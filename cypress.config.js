@@ -5,7 +5,7 @@ module.exports = defineConfig({
     setupNodeEvents(on) {
       on("before:browser:launch", (browser, launchOptions) => {
         // MapLibre needs WebGL on runners without a GPU.
-        if (process.env.CI === "true" && browser.name === "chrome" && browser.isHeadless) {
+        if (["true", "1"].includes(process.env.CI) && browser.name === "chrome" && browser.isHeadless) {
           launchOptions.args.push("--enable-unsafe-swiftshader");
         }
         return launchOptions;
