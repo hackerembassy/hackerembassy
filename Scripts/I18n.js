@@ -164,7 +164,12 @@ class I18n {
     for (const element of root.querySelectorAll("[data-i18n]")) {
       const key = element.dataset.i18n;
       if (key.startsWith("[html]")) element.innerHTML = this.t(key.slice(6));
-      else element.textContent = this.t(key);
+      else {
+        // The page can be newer than the cached English bundle. Save its text before switching languages.
+        if (i18next.getResource(this.FallbackLanguage, "translation", key) === undefined)
+          i18next.addResource(this.FallbackLanguage, "translation", key, element.textContent);
+        element.textContent = this.t(key);
+      }
     }
 
     for (const element of root.querySelectorAll("[data-i18n-attr]")) {

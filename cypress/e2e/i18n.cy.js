@@ -44,6 +44,20 @@ describe("Languages", () => {
     cy.get('link[rel="canonical"]').should("have.attr", "href", "https://hackem.cc/");
   });
 
+  it("uses the original link text when the English bundle predates the webring", () => {
+    cy.intercept("GET", "/locales/en/translation.js", (req) => {
+      req.on("response", (res) => {
+        res.body = res.body.replace("webRingNext", "unused");
+      });
+    });
+    cy.visit("/?lng=ru");
+
+    const link = 'a[data-i18n="contacts.webRingNext"]';
+    cy.get(link).should("have.text", "Далее →");
+    cy.getCy("lang-list").contains("a", "EN").click();
+    cy.get(link).should("have.text", "Next →");
+  });
+
   it("switches the language from the nav bar and remembers it", () => {
     visitWithBrowserLanguages(["en-US"]);
     cy.get("html").should("have.attr", "lang", "en");
