@@ -77,7 +77,8 @@ export default {
     "instagram": "Instagram @hackerembassy",
     "github": "GitHub github.com/hackerembassy/",
     "address": "Armenia, Yerevan, Baghramyan Ave 60 (entrance from the street)",
-    "howToFind": "How to find us"
+    "howToFind": "How to find us",
+    "webRingNext": "Next →"
   },
   "footer": {
     "stats": "Easter eggs found: {{found}} of {{total}}",

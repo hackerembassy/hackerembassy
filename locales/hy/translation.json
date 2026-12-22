@@ -75,7 +75,8 @@
     "instagram": "Instagram @hackerembassy",
     "github": "GitHub github.com/hackerembassy/",
     "address": "Հայաստան, Երևան, Բաղրամյան պող. 60 (մուտքը փողոցից)",
-    "howToFind": "Ինչպես հասնել մեզ մոտ"
+    "howToFind": "Ինչպես հասնել մեզ մոտ",
+    "webRingNext": "Հաջորդ →"
   },
   "footer": {
     "stats": "Գտնված easter egg-եր՝ {{found}} / {{total}}",
