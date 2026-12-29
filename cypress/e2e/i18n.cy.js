@@ -53,9 +53,9 @@ describe("Languages", () => {
     cy.visit("/?lng=ru");
 
     const link = 'a[data-i18n="contacts.webRingNext"]';
-    cy.get(link).should("have.text", "Далее →");
+    cy.get(link).should("have.text", "далее →");
     cy.getCy("lang-list").contains("a", "EN").click();
-    cy.get(link).should("have.text", "Next →");
+    cy.get(link).should("have.text", "next →");
   });
 
   it("switches the language from the nav bar and remembers it", () => {

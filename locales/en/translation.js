@@ -78,7 +78,8 @@ export default {
     "github": "GitHub github.com/hackerembassy/",
     "address": "Armenia, Yerevan, Baghramyan Ave 60 (entrance from the street)",
     "howToFind": "How to find us",
-    "webRingNext": "Next →"
+    "webRingPrevious": "← previous",
+    "webRingNext": "next →"
   },
   "footer": {
     "stats": "Easter eggs found: {{found}} of {{total}}",

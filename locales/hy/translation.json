@@ -76,7 +76,8 @@
     "github": "GitHub github.com/hackerembassy/",
     "address": "Հայաստան, Երևան, Բաղրամյան պող. 60 (մուտքը փողոցից)",
     "howToFind": "Ինչպես հասնել մեզ մոտ",
-    "webRingNext": "Հաջորդ →"
+    "webRingPrevious": "← նախորդ",
+    "webRingNext": "հաջորդ →"
   },
   "footer": {
     "stats": "Գտնված easter egg-եր՝ {{found}} / {{total}}",

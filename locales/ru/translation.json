@@ -76,7 +76,8 @@
     "github": "GitHub github.com/hackerembassy/",
     "address": "Армения, Ереван, пр-т Баграмяна 60 (вход с улицы)",
     "howToFind": "Как нас найти",
-    "webRingNext": "Далее →"
+    "webRingPrevious": "← назад",
+    "webRingNext": "далее →"
   },
   "footer": {
     "stats": "Найдено пасхалок: {{found}} из {{total}}",
